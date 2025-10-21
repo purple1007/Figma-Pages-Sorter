@@ -1,0 +1,22 @@
+{
+  "name": "figma-pages-sorter",
+  "version": "1.0.0",
+  "description": "A Figma plugin to sort pages alphabetically while preserving category groups",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.88.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "figma",
+    "plugin",
+    "pages",
+    "sort"
+  ],
+  "author": "",
+  "license": "MIT"
+}
